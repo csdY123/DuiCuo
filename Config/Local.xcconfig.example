@@ -1,0 +1,7 @@
+// Copy this file to Config/Local.xcconfig.
+// Local.xcconfig is read at build time and is not committed.
+APP_BUNDLE_IDENTIFIER = com.example.DuiCuo
+BROADCAST_BUNDLE_IDENTIFIER = com.example.DuiCuo.Broadcast
+APP_GROUP_ID = group.com.example.DuiCuo
+DEVELOPMENT_TEAM =
+ANALYSIS_TOKEN =

@@ -1,0 +1,6 @@
+// Used when Config/Local.xcconfig is absent. Local values override these.
+APP_BUNDLE_IDENTIFIER = com.example.DuiCuo
+BROADCAST_BUNDLE_IDENTIFIER = com.example.DuiCuo.Broadcast
+APP_GROUP_ID = group.com.example.DuiCuo
+DEVELOPMENT_TEAM =
+ANALYSIS_TOKEN =

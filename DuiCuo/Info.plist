@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>核对后的对话原文会发到你填写的本机分析地址。应用不会上传到云端。</string>
+	<key>AnalysisToken</key>
+	<string>$(ANALYSIS_TOKEN)</string>
+	<key>AppGroupID</key>
+	<string>$(APP_GROUP_ID)</string>
+	<key>BroadcastExtensionID</key>
+	<string>$(BROADCAST_BUNDLE_IDENTIFIER)</string>
+	<key>NotificationPrefix</key>
+	<string>$(APP_BUNDLE_IDENTIFIER)</string>
+</dict>
+</plist>
