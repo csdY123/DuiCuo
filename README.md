@@ -73,3 +73,7 @@ cp Config/Local.xcconfig.example Config/Local.xcconfig
 核对过的对话、草稿和报告只写在这台 iPhone 上。卸载应用后一并删除。
 
 分享出去的默认是报告摘要，不含聊天原文。
+
+## 许可
+
+本仓库使用 [PolyForm Noncommercial License 1.0.0](LICENSE)。个人、学习和其他非商业用途可以按该协议使用、修改和分发。商业用途不在许可范围内。
